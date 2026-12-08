@@ -19,6 +19,7 @@ and the skeleton/layout decision at
 | [`docs/`](docs/) | `emu198x/docs` | Emu198x documentation and current status summaries. |
 | [`emu198x.github.io/`](emu198x.github.io/) | `emu198x/emu198x.github.io` | Public GitHub Pages site for Emu198x. |
 | [`roms/`](roms/) | local workspace | Local ROM/media workspace; not a repo unless explicitly created. |
+| other folders | `emu198x/<name>` | Chip, CPU, peripheral and machine crates that moved out of the flagship under its workspace-shape decision. Each is its own repo with its own `AGENTS.md`. |
 
 ## Working here
 
