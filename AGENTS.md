@@ -18,6 +18,7 @@ and the skeleton/layout decision at
 | [`emu198x/`](emu198x/) | `emu198x/emu198x` | **Flagship** Rust workspace: emulator cores, reusable chip/CPU crates, tools, knowledge base, and release configuration. |
 | [`docs/`](docs/) | `emu198x/docs` | Emu198x documentation and current status summaries. |
 | [`emu198x.github.io/`](emu198x.github.io/) | `emu198x/emu198x.github.io` | Public GitHub Pages site for Emu198x. |
+| [`setup-emu198x/`](setup-emu198x/) | `emu198x/setup-emu198x` | GitHub Action that installs Emu198x machines on a runner and stages the ROMs the caller supplies. It contains no ROMs. |
 | [`roms/`](roms/) | local workspace | Local ROM/media workspace; not a repo unless explicitly created. |
 | other folders | `emu198x/<name>` | Chip, CPU, peripheral and machine crates that moved out of the flagship under its workspace-shape decision. Each is its own repo with its own `AGENTS.md`. |
 
