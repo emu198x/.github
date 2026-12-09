@@ -38,12 +38,36 @@ most:
 - Hardware facts come with provenance — cite a datasheet or the family's
   reference library, and record durable findings in the repo's `knowledge/`.
 
+## The chip and peripheral repos
+
+Most repos in the org hold one chip, CPU or peripheral as its own crate, such
+as [`commodore-paula-8364`](https://github.com/emu198x/commodore-paula-8364).
+They are published to crates.io and usable without the emulator, so a fix there
+helps other projects too.
+
+- Say which source shows the hardware behaviour: a datasheet or manual page, a
+  figure number, or a test on real hardware. A reference emulator that agrees
+  is a useful cross-check, not the source.
+- Add a test that fails without your change.
+- The emulator picks up each release of a chip crate within a day and runs its
+  own tests against it, so you do not need to build the emulator yourself.
+
 ## Commits and PRs
 
-- Use **conventional-commit** prefixes (`feat:`, `fix:`, `chore:`…). release-plz
-  reads them to bump the version and write the CHANGELOG.
+- Use **conventional-commit** prefixes (`feat:`, `fix:`, `chore:`…) on the PR
+  title and on every commit: we rebase-merge, so each commit lands on `main`.
+  release-plz reads them to bump the version and write the CHANGELOG.
 - Clear subjects describing the effect; explain the *why* in the body.
 - One concern per PR; fill in the PR checklist.
+- Commit with an email address GitHub knows for your account, so the commits
+  link to you. Your GitHub `noreply` address works if you keep yours private.
+- CI on your first pull request waits for a maintainer to approve the run.
+  That is GitHub's default for new contributors, not a judgement on the change.
+- If you used an AI assistant, say so in the PR. It is welcome; we want to know
+  what was checked by a person.
+
+Release notes thank outside contributors by name, with a link to the pull
+request.
 
 ## Reporting issues
 
