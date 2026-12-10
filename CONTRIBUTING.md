@@ -36,9 +36,18 @@ most:
   Lorenz, mooneye, and the others wired into CI. **Don't regress them.**
 - A correctness fix should come with the test vector that pins the behaviour.
 - Hardware facts come with provenance — cite the published source by name
-  (title, publisher or author, year, and page or section). A finding that
-  settles a design choice gets a record in the emulator's
-  [`decisions/`](https://github.com/emu198x/emu198x/tree/main/decisions).
+  (title, publisher or author, year, and page or section).
+- Record a hardware finding beside the code it describes:
+  - **Unresolved** — an issue on the emulator's tracker, plus a line under
+    Uncertainties in that chip's README linking to it.
+  - **Settled** — the test that pins it, with the source named in its header.
+    Where sources disagree, add a README line saying which one the crate
+    follows.
+  - **Too long for either** — a file in the chip repository's `notes/`
+    folder, linked from its README.
+  - **Changes how the emulator is built** — a decision record in the
+    emulator's
+    [`decisions/`](https://github.com/emu198x/emu198x/tree/main/decisions).
 
 ## The chip and peripheral repos
 
