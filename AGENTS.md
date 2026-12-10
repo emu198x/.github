@@ -15,7 +15,7 @@ and the skeleton/layout decision at
 
 | Folder | GitHub repo | Role |
 |--------|-------------|------|
-| [`emu198x/`](emu198x/) | `emu198x/emu198x` | **Flagship** Rust workspace: emulator cores, reusable chip/CPU crates, tools, knowledge base, and release configuration. |
+| [`emu198x/`](emu198x/) | `emu198x/emu198x` | **Flagship** Rust workspace: emulator cores, reusable chip/CPU crates, tools, decision records, and release configuration. |
 | [`docs/`](docs/) | `emu198x/docs` | Emu198x documentation and current status summaries. |
 | [`emu198x.github.io/`](emu198x.github.io/) | `emu198x/emu198x.github.io` | Public GitHub Pages site for Emu198x. |
 | [`setup-emu198x/`](setup-emu198x/) | `emu198x/setup-emu198x` | GitHub Action that installs Emu198x machines on a runner and stages the ROMs the caller supplies. It contains no ROMs. |
@@ -32,9 +32,9 @@ and the skeleton/layout decision at
   [`emu198x/RULES.md`](emu198x/RULES.md) and
   [`emu198x/AGENTS.md`](emu198x/AGENTS.md).
 - **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
-  Emu198x-only decisions live in [`emu198x/knowledge/decisions/`](emu198x/knowledge/decisions/).
-- **Hardware facts cite the shared reference layers.** The repo-level
-  [`emu198x/knowledge/`](emu198x/knowledge/) tree is codebase-tied distillation,
-  not the primary source library.
+  Emu198x-only decisions live in [`emu198x/decisions/`](emu198x/decisions/).
+- **Hardware facts cite the shared reference layers.** In anything public, name
+  the published source (title, publisher or author, year, page or section),
+  never a path into the private library.
 - **ROM/media files are local inputs.** Keep them in `roms/` and do not commit
   them unless a dedicated repo and provenance policy are created.
