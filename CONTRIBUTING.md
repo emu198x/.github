@@ -36,8 +36,9 @@ most:
   Lorenz, mooneye, and the others wired into CI. **Don't regress them.**
 - A correctness fix should come with the test vector that pins the behaviour.
 - Hardware facts come with provenance — cite the published source by name
-  (title, publisher or author, year, and page or section), and record durable
-  findings in the repo's `knowledge/`.
+  (title, publisher or author, year, and page or section). A finding that
+  settles a design choice gets a record in the emulator's
+  [`decisions/`](https://github.com/emu198x/emu198x/tree/main/decisions).
 
 ## The chip and peripheral repos
 
