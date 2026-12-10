@@ -8,6 +8,9 @@ body:
         Thanks for the report. Accuracy bugs are the ones that matter most —
         please name the system and include the media (or test vector) plus what
         you expected versus what happened.
+
+        Reports for the chip crates belong here too. Their repositories take
+        pull requests but not issues, so that every report is in one place.
   - type: dropdown
     id: system
     attributes:
@@ -22,6 +25,13 @@ body:
         - Other / not sure
     validations:
       required: true
+  - type: input
+    id: component
+    attributes:
+      label: Chip or crate
+      description: If you know which chip is at fault, or you use one of the chip crates on its own, name it (e.g. Paula, or emu198x-commodore-paula-8364). Leave it empty if you are not sure.
+    validations:
+      required: false
   - type: input
     id: version
     attributes:
