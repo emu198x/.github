@@ -35,8 +35,9 @@ most:
   68000), ZEXDOC/ZEXALL, Klaus Dormann's 6502 functional tests, Wolfgang
   Lorenz, mooneye, and the others wired into CI. **Don't regress them.**
 - A correctness fix should come with the test vector that pins the behaviour.
-- Hardware facts come with provenance — cite a datasheet or the family's
-  reference library, and record durable findings in the repo's `knowledge/`.
+- Hardware facts come with provenance — cite the published source by name
+  (title, publisher or author, year, and page or section), and record durable
+  findings in the repo's `knowledge/`.
 
 ## The chip and peripheral repos
 
@@ -74,3 +75,8 @@ request.
 Use the issue templates — a **bug report** (please name the system and include
 the ROM/disk/tape or test vector, plus expected vs actual behaviour) or a
 **feature request**.
+
+Every Emu198x repository shares one issue tracker, in
+[`emu198x`](https://github.com/emu198x/emu198x/issues). The chip and
+peripheral repositories have issues switched off, so report a problem with one
+of those crates there too and name the crate in the form.
